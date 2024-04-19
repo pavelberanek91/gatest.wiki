@@ -1,0 +1,1 @@
+funkce scitani a odcitani
